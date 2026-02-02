@@ -1,0 +1,23 @@
+# Compiled files
+*.class
+target/
+
+# Log files
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database files
+*.db
+*.mv.db
+*.trace.db
